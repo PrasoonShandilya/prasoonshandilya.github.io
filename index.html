@@ -1,567 +1,328 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Prasoon Shandilya</title>
-        <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v5.15.1/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-        <script>var clicky_site_ids = clicky_site_ids || []; clicky_site_ids.push(101288601);</script>
-        <script async src="//static.getclicky.com/js"></script>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prasoon Shandilya</title>
+  <meta name="description" content="Prasoon Kumar Shandilya — experimentalist working in photonics, cavity optomechanics, and quantum systems. Photography at prasoonshandilya.com." />
+  <meta name="author" content="Prasoon Kumar Shandilya" />
+  <link rel="canonical" href="https://prasoonshandilya.github.io/" />
+  <meta property="og:title" content="Prasoon Shandilya" />
+  <meta property="og:description" content="Photonics, cavity optomechanics, quantum systems, and landscape photography." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://prasoonshandilya.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23efe9dd' stroke='%23181715' stroke-width='1.5'/%3E%3Cpath d='M16 4a12 12 0 0 0 0 24 8 12 0 0 1 0-24z' fill='%23181715'/%3E%3C/svg%3E" />
 
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-            <a class="navbar-brand js-scroll-trigger" href="#page-top">
-                <span class="d-block d-lg-none">Prasoon Shandilya</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-3" src="assets/img/profile1.jpg" alt="" /></span>
-            </a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#news">News</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#leadership">Leadership</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap" rel="stylesheet" />
 
-                </ul>
-            </div>
-        </nav>
-        <!-- Page Content-->
-        <div class="container-fluid p-0">
-            <!-- About-->
-            <section class="resume-section" id="about">
-                <div class="resume-section-content">
-                    <h1 class="mb-0">
-                        Prasoon K.
-                        <span class="text-primary">Shandilya</span>
-                    </h1>
-                    <h4 class="mb-3">
-                          प्रसून कु.
-                          <span class="text-primary">शाण्डिल्य</span>
-                    </h4>
-                    <div class="social-icons">&nbsp</div>
-                    <p class="lead mb-5">I am an experienced photonics and optomechanics experimentalist.
-                       I like to use my skill, hands-on experience, and passion for nanophotonics and quantum systems
-                       to solve and address the challenges that our society faces today.
-                     </p>
-                    <div class="social-icons">
-                        <a class="social-icon" href="mailto:prasoonkumar.shandil@ucalgary.ca"><i class="fas fa-envelope"></i></a>
-                        <a class="social-icon" href="https://www.linkedin.com/in/prasoonshandilya/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="social-icon" href="https://scholar.google.com/citations?user=vzviPTYAAAAJ&hl=en" target="_blank"><i class="fas fa-graduation-cap"></i></a>
-                        <!--<a class="social-icon" href="#"><i class="fab fa-facebook-f"></i></a>-->
-                    </div>
-                </div>
-            </section>
+  <style>
+    /* Design tokens matched to Flower of the Full Moon (prasoonshandilya.com) */
+    :root,
+    html[data-theme="dark"] {
+      --canvas: #090908;
+      --surface: #151412;
+      --ink: #f4f0e6;
+      --ink-muted: rgba(244, 240, 230, 0.56);
+      --hairline: rgba(244, 240, 230, 0.10);
+      --pill-bg: rgba(244, 240, 230, 0.055);
+      --pill-border: rgba(244, 240, 230, 0.11);
+      --pill-ink: rgba(244, 240, 230, 0.72);
+      --pill-active-bg: #f1eadc;
+      --pill-active-ink: #151412;
+      --pill-active-shadow: 0 3px 12px rgba(0, 0, 0, 0.44), inset 0 1px 0 #fffdf9;
+      --card-shadow: 0 24px 64px -28px rgba(0, 0, 0, 0.78);
+      --grain-opacity: 0.025;
+      color-scheme: dark;
+    }
 
-            <hr class="m-0" />
-            <!-- Updates-->
-            <section class="resume-section" id="news">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">News</h2>
-                    <div class="subheading mb-3"></div>
-                    <div class="subheading mb-3">2022</div>
-                    <ul class="fa-ul mb-0">
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [September]  Our early access print of "Diamond Integrated Quantum Nanophotonics: Spins, Photons and Phonons" has come out and can be accessed <a href="https://doi.org/10.1109/JLT.2022.3210466">here!</a>
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [August]  I had the opportunity to give an oral presentation on "Optomechanical interface between telecom photons with spin quantum memory" at the 2022 Quanta CREATE Graduate Student Symposium.
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [June] I recieved the rare honour of my poster being upgraded to a talk at the <a href="https://www.grc.org/mechanical-systems-in-the-quantum-regime-conference/2022/">GRC 2022: Mechanical Systems in the Quantum Regime! </a>
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [June] I presented a poster on "Optomechanical Spin-Photon Interface in Diamond" at the <a href="https://www.grc.org/mechanical-systems-in-the-quantum-regime-cnference/2022/">GRC 2022: Mechanical Systems in the Quantum Regime. </a>
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [June] I was invited to give a talk at the <a href="https://www.qiqt2022.org/home"> Summer School on Quantum Information and Quantum Technology 2022 </a>. The title of my talk was "Towards quantum network nodes based on diamond: Interfacing spins, photons, and phonons".
-                      </li>
-                    </ul>
-                    <div class="subheading mb-3"></div>
-                    <div class="subheading mb-3">2021</div>
-                    <ul class="fa-ul mb-0">
-                      <!-- Patent -->
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                      [October] <b>News and Views by Nature Physics</b> published a great summary of my recent spin-optomechanical
-                      interface research. <a href="https://www.nature.com/articles/s41567-021-01365-2">Check it out here.</a>
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                      [October] My research on spin-optomechanical interface was featured in the University of Calgary <b>UToday
-                        News</b>. <a href="https://ucalgary.ca/news/university-calgary-physicists-develop-novel-approach-building-quantum-internet">Check out our interview here.</a>
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                      [October] My paper on "Optomechanical interface between telecom photons and spin quantum memory" got
-                      <a href="https://www.nature.com/articles/s41567-021-01364-3"><b>accepted by Nature Physics</b></a>!
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                      [September] Our work on "Demonstration of hybrid high-Q hexagonal boron nitride microresonators" was
-                      <b>published in ACS Photonics</b>. <a href="https://doi.org/10.1021/acsphotonics.1c00973">Check it out here.</a>
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                          [June] I presented a poster on "Optomechanical driving of spins" at the <a href="https://indico.mpl.mpg.de/event/13/">
-                            4th Workshop on Optomechanics and Brillouin Scattering (WOMBAT)</a>, Erlangen, Germany.
-                        </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [June] I had the opportunity to give an oral presentation on "Optomechanical interface between
-                        telecom photons with spin quantum memory" at <a href="https://www.cap.ca/congress-conference/2021-cap-virtual-congress-june-6-11/">CAP Virtual Congress</a>; was awarded <b>Best Oral presentation for NRC Sensor Symposium</b>.
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [June] My work on optomechanical control of quantum memory was selected for presentation during the 'Hot Topics' session
-                         at <a href="https://www.we-heraeus-stiftung.de/veranstaltungen/seminare/2021/photonic-links-for-quantum-technology-platforms/"><b>749-WE-Heraeus Seminar: Photonic Links for Quantum Technology Platforms</b></a>.
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [May] Our work on "Modifying NV center charge states with a few photon IR microcavity fields" has
-                         been accepted in the <b>Proceedings of CLEO</b>. <a href="https://doi.org/10.1364/CLEO_QELS.2021.FTh4M.3"> Check it out here. </a>
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                          [May] My work on "Optomechanical spin control of nitrogen-vacancy centers in diamond" was
-                          accepted in the <b>Proceedings of CLEO</b>. <a href="https://doi.org/10.1364/CLEO_AT.2021.JW4L.2">[Oral, paper]</a>
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                          [March] My work on "Optomechanical driving of spins" was accepted in the Proceedings of <b>SPIE
-                            (PHOTONICS WEST)</b> OPTO: Quantum Computing, Communication, and Simulation. <a href="http://dx.doi.org/10.1117/12.2582902">[Oral, paper]</a>
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [February] I presented a poster on "Optomechanical control of qubits", <a href="https://beyondc.at/events/sfb-beyondc-winter-workshop-2021/">
-                          SFB BeyondC Winter Workshop</a>, Vienna, Austria.
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [February] I gave an oral presentation on "Optomechanical control of qubits", The Sixth Annual University of Calgary
-                         PHAS Symposium, Calgary, Canada.
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [January] I presented a poster on "Optomechanical control of qubits", <a href="https://quantumdays.ca/">
-                          Quantum Days Conference</a>.
-                      </li>
-                    </ul>
-                    <div class="subheading mb-3"></div>
-                    <div class="subheading mb-3">2020</div>
-                    <ul class="fa-ul mb-0">
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [December] I presented a poster on "Optomechanical driving of spins", Canadian Photonics Online Meetup.
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [May] Our work on "Demonstration of hexagonal boron nitride optical microcavities with Q >
-                        200,000" was accepted in the <b>Proceedings of CLEO</b>. <a href="http://dx.doi.org/10.1364/CLEO_SI.2020.SM4R.1"> Check it out here. </a>
-                      </li>
-                    </ul>
-                    <div class="subheading mb-3"></div>
-                    <div class="subheading mb-3">2019</div>
-                    <ul class="fa-ul mb-0">
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [July] I presented a poster on "Diamond quantumn nanophotonics", 2019 Quantum Alberta Workshop, Edmonton, Canada.
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [June] I gave an oral presentation on hexagonal boron nitride cavity optomechanics,
-                        <a href="https://uwaterloo.ca/institute-for-quantum-computing/events/spin-canada-2019/#program">Spin Canada 2019</a>, Montebello, Quebec, Canada.
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        [May] My work on hexagonal boron nitride cavity optomechanics was accepted in the
-                        <b>Proceedings of CLEO</b>. <a href="https://doi.org/10.1364/CLEO_AT.2021.JW4L.2">[Oral, paper]</a>
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                      [January] My work on "Hexagonal Boron Nitride Cavity Optomechanics" was <b>published in Nano
-                        Letters</b>. <a href="https://doi.org/10.1364/CLEO_SI.2019.SF1J.3">Check it out here.</a>
-                      </li>
-                    </ul>
+    html[data-theme="paper"] {
+      --canvas: #efe9dd;
+      --surface: #fcfaf5;
+      --ink: #181715;
+      --ink-muted: rgba(24, 23, 21, 0.66);
+      --hairline: rgba(24, 23, 21, 0.11);
+      --pill-bg: rgba(24, 22, 18, 0.045);
+      --pill-border: rgba(24, 22, 18, 0.09);
+      --pill-ink: rgba(24, 22, 18, 0.68);
+      --pill-active-bg: #181715;
+      --pill-active-ink: #fffdf8;
+      --pill-active-shadow: 0 3px 12px rgba(28, 24, 16, 0.14);
+      --card-shadow: 0 18px 46px -22px rgba(28, 24, 18, 0.14);
+      --grain-opacity: 0.032;
+      color-scheme: light;
+    }
 
-                    <br>
-                    <p> Last updated on September 28, 2022 </p>
-                </div>
-            </section>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-            <hr class="m-0" />
-            <!-- Leadership roles-->
-            <section class="resume-section" id="leadership">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Leadership roles</h2>
-                    <div class="subheading mb-3">Professional engagement</div>
-                    <ul class="fa-ul mb-0">
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            2022: Judge, Quanta CREATE 2022 Graduate Symposium
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            2020-2022: Vice President Operations, UCalgary nanoGroup
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            2021-2022: Judge, Calgary Youth Science Fair
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            2020-2021: Co-organizer - Quanta Industry Series webinars 2020, Quanta CREATE
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            2020: Co-organizer - UCalgary GSA’s Road To Success In Grad School
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            2018-2020: Organizer - Barclay Lab Journal Club
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            2014-2015: Vice President Finance - IISER Kolkata Inquivesta
-                        </li>
-                    </ul>
-                    <div class="subheading mb-3"></div>
-                    <div class="subheading mb-3">Volunteering</div>
-                    <ul class="fa-ul mb-0">
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                          2021: International Day of Light, Canada
-                      </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            2020-2021: Committee member - Academic Support, UCalgary GSA
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            2019-2021: Let’s Talk Science at the University of Calgary
-                        </li>
-                    </ul>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Skills-->
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-                  <h2 class="mb-5">Skills</h2>
-                  <div class="subheading mb-3">Research Workflow</div>
-                  <ul class="fa-ul mb-0">
-                  <li>
-                      <span class="fa-li"><i class="fas fa-circle"></i></span>
-                      Nanophotonics: Cavity Optomechanics
-                  </li>
-                  <ul class="fa-ul mb-0">
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                          Designing and testing micro- and nano-fabricated optical and mechanical structures.
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                          Controlling cavity optomechanical systems.
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                          Modelling and simulation of micro- and nano-structures using COMSOL Multiphysics.
-                      </li>
-                  </ul>
-                  <li>
-                        <span class="fa-li"><i class="fas fa-circle"></i></span>
-                        Nanophotonics: Quantum Photonics
-                  </li>
-                  <ul class="fa-ul mb-0">
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Characterising and controlling complex system of electronic and nuclear spins.
-                    </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Diamond processing: cleaning and color center creation.
-                    </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Setting laser-optics instrumentation (confocal and wide-field microscopes) and hardware debugging.
-                    </li>
-                  </ul>
-                  <li>
-                        <span class="fa-li"><i class="fas fa-circle"></i></span>
-                        General
-                  </li>
-                  <ul class="fa-ul mb-0">
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Measurement and data acquisition automation using MATLAB.
-                    </li>
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+    }
 
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Data analysis and numerical estimations using MATLAB or Python.
-                    </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Production of final plots, diagrams, and illustrations using Adobe Illustrator.
-                    </li>
-                    <li>
-                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Collaborative drafting of research papers using LaTeX on Overleaf.
-                    </li>
-                  </ul>
-                </ul>
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
 
-                  <div class="subheading mb-3"></div>
+    /* Subtle archival paper grain */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: var(--grain-opacity);
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
 
-                  <div class="subheading mb-3">Programming Languages & Tools</div>
-                  <ul class="list-inline dev-icons">
-                      <li class="list-inline-item">MATLAB</li>
-                      <li class="list-inline-item"><i class="fab fa-python"></i></li>
-                      <li class="list-inline-item"><i class="fab fa-java"></i></li>
-                      <li class="list-inline-item">COMSOL</li>
-                      <li class="list-inline-item"><i class="fab fa-html5"></i></li>
-                      <li class="list-inline-item"><i class="fab fa-android"></i></li>
-                      <li class="list-inline-item"><i class="fab fa-github"></i></li>
-                  </ul>
-                  <ul class="fa-ul mb-0">
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                        Vacuum and cryogenic systems
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                      RF Spectrum and network analyzers
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                      Arbitrary waveform and signal generators
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                      Nano and micro-positioners
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                     Fiber and free-space optics
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                     Photon counters and detectors
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                     Optical spectrometers and spectrum analyzers
-                      </li>
-                      <li>
-                          <span class="fa-li"><i class="fas fa-check"></i></span>
-                     Tunable telecom and visible lasers
-                      </li>
-                    </ul>
+    .topbar {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: flex-end;
+      padding: 1.5rem 1.75rem 0;
+    }
 
-                </div>
-            </section>
+    .theme-toggle {
+      appearance: none;
+      border: 1px solid var(--pill-border);
+      background: var(--pill-bg);
+      color: var(--pill-ink);
+      font-family: "Inter", sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.44rem 0.9rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: opacity 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
 
-            <hr class="m-0" />
-            <!-- Experience-->
-            <section class="resume-section" id="experience">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Experience</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Research Assistant</h3>
-                            <div class="subheading mb-3">University of Calgary</div>
-                            <ul>
-                              <li>Developed innovative experimental techniques to demonstrate optomechanical
-                              driving of spins, a goal pursued by several leading groups around the world.</li>
-                              <li>Presented my research at numerous international conferences.</li>
-                              <li>Collaborated with international groups to develop nano-optomechanical devices using a novel material.</li>
-                              <li>Automated a robust design workflow of cavity optomechanics and color-center quantum measurements by developing
-                                scripts and graphical user interfaces in MATLAB.</li>
-                              <li>Co-advised lab members in photonics and cavity optomechanics measurement techniques.</li>
-                            </ul>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2018 - Present</span></div>
-                    </div>
+    .theme-toggle:hover {
+      opacity: 0.85;
+      color: var(--ink);
+    }
 
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Graduate Teaching Assistant</h3>
-                            <div class="subheading mb-3">University of Calgary</div>
-                            <ul>
-                            <li>PHYS435 (2019): Graded assignments and exams for 45 third-year undergraduate students taking the course
-                              on Fourier analysis, Laplace Transforms, and complex analysis.</li>
-                            <li>PHYS323 (2018): Supervised laboratory experiments, and graded lab-reports for 20 second-year undergraduate
-                                students on optics & electromagnetism course.</li>
-                              </ul>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2018 - 2019</span></div>
-                    </div>
+    .stage {
+      position: relative;
+      z-index: 1;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.5rem 4rem;
+    }
 
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Senior Thesis Researcher</h3>
-                            <div class="subheading mb-3">IISER Kolkata</div>
-                            <ul>
-                            <li>Re-conceptualized the criteria for experimentally testing the entanglement of continuous-variable
-                              quantum states.</li>
-                            </ul>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2012 - 2017</span></div>
-                    </div>
+    .card {
+      width: 100%;
+      max-width: 580px;
+      text-align: center;
+      padding: 1rem 0.5rem;
+    }
 
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Graduate Teaching Assistant</h3>
-                            <div class="subheading mb-3">IISER Kolkata</div>
-                            <ul>
-                            <li>Teaching Assistant for Python Programing I-II (40 students): Conducted weekly
-                              tutorials, problem-solving sessions, and graded assignments.</li>
-                            </ul>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2016 - 2017</span></div>
-                    </div>
+    h1 {
+      margin: 0;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(2.6rem, 7vw, 3.8rem);
+      font-weight: 400;
+      line-height: 1.06;
+      letter-spacing: -0.01em;
+    }
 
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Research Intern</h3>
-                            <div class="subheading mb-3">IISER Kolkata</div>
-                            <ul>
-                            <li>Reviewed quantum secure direct communication protocols using GHZ states
-                              and entanglement swapping that enables data sharing among any arbitrary number
-                              of users without a direct quantum channel.</li>
-                            </ul>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2016</span></div>
-                    </div>
+    .devanagari {
+      margin: 0.45rem 0 0;
+      font-family: "Tiro Devanagari Sanskrit", serif;
+      font-size: 1.1rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.015em;
+    }
 
-                    <div class="subheading mb-3"></div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Research Intern</h3>
-                            <div class="subheading mb-3">IIT Bombay</div>
-                            <ul>
-                            <li>Assisted in determining the linear optical properties of Azulene using a numerical approach based
-                              on the Pariser–Parr–Pople model hamiltonian. It required us to develop code for
-                            estimating the structure of the compound.</li>
-                          </ul>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2015</span></div>
-                    </div>
-                </div>
-            </section>
+    .divider {
+      width: 36px;
+      height: 1px;
+      background: var(--hairline);
+      margin: 1.85rem auto;
+      border: 0;
+    }
 
-            <hr class="m-0" />
-            <!-- Education-->
-            <section class="resume-section" id="education">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Education</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">University of Calgary</h3>
-                            <div class="subheading mb-3">Doctor of Philosophy</div>
-                            <div>Proposed thesis title: Controlling Spins Using an Optomechanical Resonator</div>
-                            <!--<p>GPA: 3.85</p>-->
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">January 2018- Present</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">IISER Kolkata</h3>
-                            <div class="subheading mb-3">BSc-MSc Dual in Physics</div>
-                            <div>Thesis title: Entanglement Criteria for Non-Gaussian States</div>
-                            <!--<p>GPA: 3.56</p> -->
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">August 2012 - May 2017</span></div>
-                    </div>
-                </div>
-            </section>
+    .description {
+      margin: 0 auto 2.2rem;
+      max-width: 48ch;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(1.24rem, 2.8vw, 1.44rem);
+      font-weight: 400;
+      line-height: 1.56;
+      color: var(--ink);
+    }
 
-            <hr class="m-0" />
-            <!-- Interests-->
-            <section class="resume-section" id="interests">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Interests</h2>
-                    <p>Apart from being an experimatal researcher, I lead a team of graduate students to promote nanotechnology on campus and province-wide. I have experience managing projects, fundraising, and organizing large scale events such as conferences and networking meetings.</p>
-                    <p class="mb-0">For fun, I like to dabble at cooking, hiking, digital art and photography. </p>
-                    <div class="subheading mb-3"></div>
-                    <p class="mb-0">Also, below are some cool images from my research.</p>
-                    <div class="subheading mb-3"></div>
-                      <div class="ssslideshow-container">
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+    }
 
-                        <div class="ssmySlides ssfade">
-                          <div class="ssnumbertext">Oct 2021</div>
-                          <img src="assets/img/ss/cI_v4.jpg" style="width:60%">
-                          <div class="sstext">My design interpretation of our work on spin-telecom interface.</div>
-                        </div>
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      padding: 0.56rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid var(--pill-border);
+      background: var(--pill-bg);
+      color: var(--pill-ink);
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      transition: transform 0.18s ease, opacity 0.18s ease, background-color 0.2s ease, color 0.2s ease;
+    }
 
-                        <div class="ssmySlides ssfade">
-                          <div class="ssnumbertext">Feb 2021</div>
-                          <img src="assets/img/ss/omt.jpg" style="width:100%";>
-                          <div class="sstext">First experimental demonstration of telecom photon-spin memory interface using phonons! Read more here: arXiv:2102.04597</div>
-                        </div>
+    .link-pill:hover {
+      color: var(--ink);
+      transform: translateY(-1px);
+    }
 
-                        <div class="ssmySlides ssfade">
-                          <div class="ssnumbertext">Feb 2021</div>
-                          <img src="assets/img/ss/gsa.jpg" style="width:50%">
-                          <div class="sstext">Diamond disk of dynamical stress - A first gen. nanoscale device for the realization of quantum networks.</div>
-                        </div>
+    .link-pill.primary {
+      background: var(--pill-active-bg);
+      color: var(--pill-active-ink);
+      border-color: transparent;
+      box-shadow: var(--pill-active-shadow);
+    }
 
-                        <div class="ssmySlides ssfade">
-                          <div class="ssnumbertext">Sep 2020</div>
-                          <img src="assets/img/ss/setup.jpg" style="width:70%">
-                          <div class="sstext">My experimental setup of the innermost core of the spin-telecom interface.</div>
-                        </div>
+    .link-pill.primary:hover {
+      color: var(--pill-active-ink);
+      opacity: 0.92;
+    }
 
-                        <div class="ssmySlides ssfade">
-                          <div class="ssnumbertext">Nov 2019</div>
-                          <img src="assets/img/ss/hBN_com.jpg" style="width:55%">
-                          <div class="sstext">My design representation of hBN cavity optomechanics.</div>
-                        </div>
+    .copy-note {
+      min-height: 1.2rem;
+      margin: 1.25rem 0 0;
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.03em;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
 
+    .copy-note.visible {
+      opacity: 1;
+    }
 
-                        <a class="ssprev" onclick="plusSlides(-1)">&#10094;</a>
-                        <a class="ssnext" onclick="plusSlides(1)">&#10095;</a>
-                      </div>
-                      <br>
+    @media (max-width: 520px) {
+      .topbar {
+        padding: 1.25rem 1.25rem 0;
+      }
 
+      .stage {
+        padding: 1.5rem 1.25rem 3.5rem;
+      }
 
-                      <div style="text-align:center">
-                        <span class="ssdot" onclick="currentSlide(1)"></span>
-                        <span class="ssdot" onclick="currentSlide(2)"></span>
-                        <span class="ssdot" onclick="currentSlide(3)"></span>
-                        <span class="ssdot" onclick="currentSlide(4)"></span>
-                        <span class="ssdot" onclick="currentSlide(5)"></span>
-                      </div>
-                </div>
-            </section>
+      .links {
+        gap: 0.55rem;
+      }
 
-            <hr class="m-0" />
+      .link-pill {
+        padding: 0.54rem 1rem;
+        font-size: 0.82rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
+      Dark
+    </button>
+  </div>
 
-        </div>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Third party plugin JS-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-    </body>
+  <main class="stage">
+    <article class="card">
+      <h1>Prasoon Shandilya</h1>
+      <p class="devanagari" lang="sa">प्रसून शाण्डिल्य</p>
+
+      <hr class="divider" />
+
+      <p class="description">
+        Experimentalist working in photonics, cavity optomechanics, and quantum systems&mdash;building quantum devices and photographing quiet landscapes.
+      </p>
+
+      <nav class="links" aria-label="Links">
+        <a class="link-pill primary" href="https://prasoonshandilya.com/">
+          Photography <span aria-hidden="true">↗</span>
+        </a>
+        <a class="link-pill" href="https://www.linkedin.com/in/prasoonshandilya/" target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+        <a class="link-pill" href="https://scholar.google.com/citations?user=vzviPTYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
+          Google Scholar
+        </a>
+        <a class="link-pill" id="emailLink" href="mailto:hello@prasoonshandilya.com">
+          Email
+        </a>
+      </nav>
+
+      <p class="copy-note" id="copyNote" aria-live="polite"></p>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("themeToggle");
+      var saved = null;
+      try {
+        saved = localStorage.getItem("ps-theme");
+      } catch (e) {}
+
+      function applyTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        btn.textContent = theme === "dark" ? "Paper" : "Dark";
+      }
+
+      if (saved === "dark" || saved === "paper") {
+        applyTheme(saved);
+      } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        applyTheme("dark");
+      }
+
+      btn.addEventListener("click", function () {
+        var next = root.getAttribute("data-theme") === "dark" ? "paper" : "dark";
+        applyTheme(next);
+        try {
+          localStorage.setItem("ps-theme", next);
+        } catch (e) {}
+      });
+
+      var emailLink = document.getElementById("emailLink");
+      var copyNote = document.getElementById("copyNote");
+      if (emailLink && navigator.clipboard) {
+        emailLink.addEventListener("click", function () {
+          navigator.clipboard.writeText("hello@prasoonshandilya.com").then(function () {
+            copyNote.textContent = "Copied hello@prasoonshandilya.com";
+            copyNote.classList.add("visible");
+            setTimeout(function () {
+              copyNote.classList.remove("visible");
+            }, 2200);
+          }).catch(function () {});
+        });
+      }
+    })();
+  </script>
+</body>
 </html>
